@@ -8,3 +8,4 @@ spec:
     - team-a
   profile:
     displayName: Dana Janickova
+    email: example@gmail.com
