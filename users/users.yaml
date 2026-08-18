@@ -6,3 +6,5 @@ metadata:
 spec:
   memberOf:
     - team-a
+  profile:
+    displayName: Dana Janickova
